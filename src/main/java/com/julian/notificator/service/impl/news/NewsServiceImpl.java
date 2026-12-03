@@ -119,20 +119,15 @@ public class NewsServiceImpl implements NewsService {
 
         sb.append("────────────────────\n\n");
 
-        int count = 1;
-
         for (var entry : feed.getEntries().stream().limit(limit).toList()) {
 
             String title = StringEscapeUtils.unescapeHtml4(entry.getTitle());
 
             // Titular
-            sb.append("*")
-              .append(String.format("%02d", count++))
-              .append(" ")
-              .append(emoji)
-              .append("* ")
-              .append(title)
-              .append("\n");
+            sb.append(emoji)
+            .append(" *")
+            .append(title)
+            .append("*\n");
 
             // Descripción (solo para noticias deportivas)
             if (includeDescription && entry.getDescription() != null) {
