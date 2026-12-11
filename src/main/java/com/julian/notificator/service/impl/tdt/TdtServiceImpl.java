@@ -38,24 +38,24 @@ public class TdtServiceImpl implements TdtService {
         List<String> combinedChannels = new ArrayList<>();
         combinedChannels.add("La1.TV");
         combinedChannels.add("La2.TV");
-        combinedChannels.add("Antena 3.es");
+        combinedChannels.add("Antena3.es");
         combinedChannels.add("Cuatro.TV");
         combinedChannels.add("Telecinco.TV");
-        combinedChannels.add("La Sexta.es");
-        combinedChannels.add("La Séptima.es");
+        combinedChannels.add("LaSexta.es");
+        combinedChannels.add("LaSeptima.es");
         combinedChannels.add("Telemadrid.TV");
         combinedChannels.add("LaOtra.TV");
-        combinedChannels.add("Movistar Plus.es");
-        combinedChannels.add("M+ Estrenos.es");
-        combinedChannels.add("M+ Hits.es");
-        combinedChannels.add("M+ Vamos.es");
-        combinedChannels.add("M+ Vamos 2.es");
-        combinedChannels.add("M+ Vamos 3.es");
+        combinedChannels.add("MovistarPlus.es");
+        combinedChannels.add("MovistarEstrenos.es");
+        combinedChannels.add("MovistarHits.es");
+        combinedChannels.add("MovistarVamos.es");
+        combinedChannels.add("MovistarVamos2.es");
+        combinedChannels.add("MovistarVamos3.es");
         combinedChannels.add("RMTV.TV");
         combinedChannels.add("TDP.TV");
         combinedChannels.add("Replay.es");
-        combinedChannels.add("Eurosport 1.es");
-        combinedChannels.add("Eurosport 2.es");
+        combinedChannels.add("Eurosport1.es");
+        combinedChannels.add("Eurosport2.es");
 
         tdtProperties.getAtresmedia().stream()
                 .filter(c -> !combinedChannels.contains(c))
